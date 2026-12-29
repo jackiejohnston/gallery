@@ -1,4 +1,89 @@
 ---
+- slug: art-maui-2026
+  year: 2026
+  title: "Art Maui"
+  gallery: Viewpoints Gallery
+  selection-process: juried
+  juror-curator: Tyler Cann
+  city: Makawao
+  state: Hawaii
+  category: Juried group exhibit
+  url: https://www.artmaui.org/
+- slug: impressions-and-imprints-2026
+  year: 2026
+  title: "Impressions &amp; Imprints"
+  gallery: Hui No'eau Visual Arts Center
+  selection-process: juried
+  juror-curator: David Peterson, Michael Takemoto &amp; David Vitarelli
+  city: Makawao
+  state: Hawaii
+  category: Juried group exhibit
+  url: https://www.huinoeau.com/exhibitions/2026/5/impressions-amp-imprints
+- slug: 98-annual-exhibition
+  year: 2026
+  title: "Honolulu Printmakers 98th Annual Exhibition"
+  gallery: Honolulu Printmakers & Downtown Art Center
+  selection-process: juried
+  juror-curator: Melanie Yazzie
+  city: Honolulu
+  state: Hawaii
+  category: Juried group exhibit
+  award: the George Ellis Memorial Award
+  award-for: Watching You Watching Me
+  url: https://www.honoluluprintmakers.org/
+- slug: hui-annual-exhibit-2026
+  year: 2026
+  title: "Annual Juried Exhibition"
+  gallery: Hui No'eau Visual Arts Center
+  selection-process: juried
+  juror-curator: Denise Karabinus
+  city: Makawao
+  state: Hawaii
+  category: Juried group exhibit
+  url: https://www.huinoeau.com/exhibitions/2026/annualjuried
+- slug: midsummer-art-celebration-2025
+  year: 2025
+  title: "MidSummer Art Celebration"
+  gallery: Wailoa Center
+  selection-process: juried
+  juror-curator: Donnie Cervantes
+  city: Hilo
+  state: Hawaii
+  category: Juried group exhibit
+  url: https://www.wailoacenter.com/
+- slug: heart-of-the-hui-2025
+  year: 2025
+  title: "Heart of the Hui: Student &amp; Faculty Showcase"
+  gallery: Hui No'eau Visual Arts Center
+  selection-process: juried
+  juror-curator: Bob Flint, Nancy Skrimstad, Damian Smith &amp; Roberta Ann Weisenburg
+  city: Makawao
+  state: Hawaii
+  category: Juried group exhibit
+  url: https://www.huinoeau.com/exhibitions/2025/5/heart-of-the-hui-student-amp-faculty-showcase
+- slug: 97-annual-exhibition
+  year: 2025
+  title: "Honolulu Printmakers 97th Annual Exhibition"
+  gallery: Honolulu Printmakers & Downtown Art Center
+  selection-process: juried
+  juror-curator: Elizabeth Ferrill
+  city: Honolulu
+  state: Hawaii
+  category: Juried group exhibit
+  url: https://www.honoluluprintmakers.org/
+- slug: malama-wao-akua-2024
+  year: 2024
+  title: "Mālama Wao Akua"
+  gallery: Hui No'eau Visual Arts Center
+  selection-process: juried
+  juror-curator: Michael Takemoto &amp; Kat M. Lui
+  city: Makawao
+  state: Hawaii
+  category: Juried group exhibit
+  award: the Juror's Choice award
+  award-for: ʻAha
+  award-for-slug: aha
+  url: https://www.huinoeau.com/exhibitions/2024/malamawaoakua
 - slug: 96-annual-exhibition
   year: 2024
   title: "Honolulu Printmakers 96th Annual Exhibition"
@@ -59,6 +144,16 @@
   juror-curator: elected officials
   category: Curated group exhibit
   url: https://sfca.hawaii.gov/art-at-the-capitol-2023/
+- slug: light-and-shadow-2023
+  year: 2023
+  title: "Light and Shadow: A B&amp;W Photography Exhibit"
+  gallery: Wailoa Center
+  selection-process: juried
+  juror-curator: Steven Garon &amp; Wayne Levin
+  city: Hilo
+  state: Hawaii
+  category: Juried group exhibit
+  url: https://www.wailoacenter.com/
 - slug: hui-annual-exhibit-2023
   year: 2023
   title: Annual Juried Exhibition
