@@ -17,7 +17,7 @@ layout: default
           {% assign desktop_height = desktop_longest_side %}
           {% assign desktop_width = desktop_longest_side %}
         {% endif %}
-        <a href="{{ site.cloudinary_folder | append: 'c_scale,h_' | append: primary_image.first.width | append: ',w_' | append: primary_image.first.height | append: '/' | append: primary_image.first.url }}"
+        <a href="{{ site.cloudinary_folder | append: 'c_scale,w_' | append: primary_image.first.width | append: ',h_' | append: primary_image.first.height | append: '/' | append: primary_image.first.url }}"
         id="{{ primary_image.first.url | replace: '/', '' | replace: '.', '' }}-main"
         data-pswp-width="{{ primary_image.first.width }}"
         data-pswp-height="{{ primary_image.first.height }}"
@@ -26,7 +26,7 @@ layout: default
         </a>
         {% assign secondary_images = site.data.images | where: "art_slug", page.slug | where: "public", true | where: "primary", false %}
         {% for secondary_image in secondary_images %}
-          <a href="{{ site.cloudinary_folder | append: 'c_scale,h_' | append: secondary_image.width | append: ',w_' | append: secondary_image.height | append: '/' | append: secondary_image.url }}"
+          <a href="{{ site.cloudinary_folder | append: 'c_scale,w_' | append: secondary_image.width | append: ',h_' | append: secondary_image.height | append: '/' | append: secondary_image.url }}"
           id="{{ secondary_image.url | replace: '/', '' | replace: '.', '' }}-main"
           data-pswp-width="{{ secondary_image.width }}"
           data-pswp-height="{{ secondary_image.height }}"
@@ -109,7 +109,7 @@ layout: default
                 {% for consignment in consignments %}
                   <a itemprop="url" href="{{ consignment.url }}" target="_blank">{{ consignment.gallery }}</a>
                   <div class="mt-2">
-                    <span itemprop="priceCurrency" content="USD">$</span><span itemprop="price" content="{{ consignment.listed_price }}">{{ consignment.listed_price }}</span> {% if consignment.framed %}framed{% else %}unframed{% endif %}
+                    <span itemprop="priceCurrency" content="USD">$</span><span itemprop="price" content="{{ consignment.listed_price }}">{{ consignment.listed_price }}</span> {% if consignment.framed == true %}framed{% elsif consignment.framed == false %}unframed{% endif %}
                     <a href="{{ consignment.url }}" class="btn btn-sm btn-primary text-uppercase font-monospace ms-2" target="_blank">Buy Now</a>
                   </div>
                 {% endfor %}
