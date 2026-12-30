@@ -285,3 +285,10 @@
   public: true
   width: 2400
   height: 1775
+- art_slug: keanae-lookout
+  url: v1798601004/Keanae_Lookout_12x16_mcrnoz.jpg
+  caption:
+  primary: true
+  public: true
+  width: 1741
+  height: 2400
