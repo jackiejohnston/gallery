@@ -104,6 +104,16 @@
   state: Hawaii
   category: Juried group exhibit
   url: https://www.huinoeau.com/exhibitions/2024/1/2024-annual-juried-exhibition
+- slug: art-at-the-capitol-2024
+  year: 2024
+  title: Art at the Capitol
+  gallery: Hawaii State Capitol
+  city: Honolulu
+  state: Hawaii
+  selection-process: curated
+  juror-curator: elected officials
+  category: Curated group exhibit
+  url: https://sfca.hawaii.gov/2024-art-at-the-capitol/
 - slug: malama-wao-akua-2023
   year: 2023
   title: Mālama Wao Akua
